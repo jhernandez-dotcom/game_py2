@@ -1,0 +1,14 @@
+[project]
+name = "barbarians-wrath"
+version = "0.1.0"
+description = "Retro 2D action-platformer prototype built with Python + GLFW + OpenGL"
+requires-python = ">=3.11"
+dependencies = [
+  "glfw>=2.7.0",
+  "numpy>=1.26.0",
+  "PyOpenGL>=3.1.7",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
