@@ -1,0 +1,11 @@
+Placeholder assets list:
+- player_idle.png (pending)
+- player_attack.png (pending)
+- snake_walk.png (pending)
+- skeleton_walk.png (pending)
+- werewolf_walk.png (pending)
+- tiles_mountains.png (pending)
+- tiles_castle.png (pending)
+- sfx_slash.wav (pending)
+- sfx_hurt.wav (pending)
+- music_level1.ogg (pending)
